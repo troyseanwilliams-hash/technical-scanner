@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "generated_at": "2026-12-04T02:48:10Z",
+  "generated_at": "2026-12-04T03:01:27Z",
   "data_source": "Yahoo Finance",
   "tickers": [
     {
@@ -698,6 +698,374 @@
         "R2": 143.5,
         "S1": 136.65,
         "S2": 133.44
+      },
+      "signals": []
+    },
+    {
+      "ticker": "IBM",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 274.67,
+        "change_pct": 8.71,
+        "volume": 13605300,
+        "vol_avg50": 5181280,
+        "vol_ratio": 2.63,
+        "sma20": 242.63,
+        "sma50": 238.97,
+        "sma200": 243.87,
+        "rsi14": 72.16,
+        "macd": 3.48,
+        "macd_signal": 0.4,
+        "macd_hist": 3.07
+      },
+      "previous": {
+        "close": 252.66,
+        "change_pct": 2.48,
+        "volume": 4240100,
+        "vol_avg50": 4999906,
+        "vol_ratio": 0.85,
+        "sma20": 241.61,
+        "sma50": 238.13,
+        "sma200": 243.8,
+        "rsi14": 60.48,
+        "macd": 1.0,
+        "macd_signal": -0.36,
+        "macd_hist": 1.37
+      },
+      "high_52w": 332.46,
+      "low_52w": 199.19,
+      "swing_high_20": 258.59,
+      "swing_low_20": 222.74,
+      "pivots": {
+        "P": 251.3,
+        "R1": 255.18,
+        "R2": 257.69,
+        "S1": 248.79,
+        "S2": 244.91
+      },
+      "signals": [
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 274.67 broke above the 20-session swing high 258.59 on volume ratio 2.63 (volume 13,605,300 vs 50-day avg 5,181,280).",
+          "invalidation": 258.59
+        }
+      ]
+    },
+    {
+      "ticker": "QUBT",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 6.21,
+        "change_pct": 11.89,
+        "volume": 28071900,
+        "vol_avg50": 7777598,
+        "vol_ratio": 3.61,
+        "sma20": 5.41,
+        "sma50": 6.51,
+        "sma200": 8.23,
+        "rsi14": 56.71,
+        "macd": -0.33,
+        "macd_signal": -0.5,
+        "macd_hist": 0.17
+      },
+      "previous": {
+        "close": 5.55,
+        "change_pct": 4.13,
+        "volume": 7368900,
+        "vol_avg50": 7515018,
+        "vol_ratio": 0.98,
+        "sma20": 5.42,
+        "sma50": 6.57,
+        "sma200": 8.24,
+        "rsi14": 48.6,
+        "macd": -0.44,
+        "macd_signal": -0.54,
+        "macd_hist": 0.1
+      },
+      "high_52w": 14.45,
+      "low_52w": 3.98,
+      "swing_high_20": 6.99,
+      "swing_low_20": 3.98,
+      "pivots": {
+        "P": 5.46,
+        "R1": 5.77,
+        "R2": 5.98,
+        "S1": 5.24,
+        "S2": 4.93
+      },
+      "signals": []
+    },
+    {
+      "ticker": "VST",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 133.72,
+        "change_pct": -0.31,
+        "volume": 3415900,
+        "vol_avg50": 6643490,
+        "vol_ratio": 0.51,
+        "sma20": 127.02,
+        "sma50": 138.48,
+        "sma200": 149.84,
+        "rsi14": 52.77,
+        "macd": -2.36,
+        "macd_signal": -4.11,
+        "macd_hist": 1.75
+      },
+      "previous": {
+        "close": 134.14,
+        "change_pct": 2.39,
+        "volume": 3260400,
+        "vol_avg50": 6663416,
+        "vol_ratio": 0.49,
+        "sma20": 126.35,
+        "sma50": 138.56,
+        "sma200": 150.02,
+        "rsi14": 53.18,
+        "macd": -3.1,
+        "macd_signal": -4.55,
+        "macd_hist": 1.45
+      },
+      "high_52w": 182.56,
+      "low_52w": 110.89,
+      "swing_high_20": 136.73,
+      "swing_low_20": 110.89,
+      "pivots": {
+        "P": 133.43,
+        "R1": 136.07,
+        "R2": 138.01,
+        "S1": 131.5,
+        "S2": 128.86
+      },
+      "signals": []
+    },
+    {
+      "ticker": "CIBR",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 110.74,
+        "change_pct": 8.33,
+        "volume": 6761200,
+        "vol_avg50": 2443292,
+        "vol_ratio": 2.77,
+        "sma20": 96.26,
+        "sma50": 100.77,
+        "sma200": 86.36,
+        "rsi14": 69.28,
+        "macd": 0.99,
+        "macd_signal": -0.78,
+        "macd_hist": 1.76
+      },
+      "previous": {
+        "close": 102.22,
+        "change_pct": 0.9,
+        "volume": 3030900,
+        "vol_avg50": 2356134,
+        "vol_ratio": 1.29,
+        "sma20": 95.59,
+        "sma50": 100.64,
+        "sma200": 86.14,
+        "rsi14": 58.69,
+        "macd": -0.05,
+        "macd_signal": -1.22,
+        "macd_hist": 1.17
+      },
+      "high_52w": 112.5,
+      "low_52w": 60.07,
+      "swing_high_20": 102.5,
+      "swing_low_20": 89.88,
+      "pivots": {
+        "P": 101.22,
+        "R1": 103.5,
+        "R2": 104.78,
+        "S1": 99.94,
+        "S2": 97.67
+      },
+      "signals": [
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 110.74 broke above the 20-session swing high 102.50 on volume ratio 2.77 (volume 6,761,200 vs 50-day avg 2,443,292).",
+          "invalidation": 102.5
+        },
+        {
+          "type": "new_52w_high",
+          "direction": "bullish",
+          "detail": "Today's high 112.50 met or exceeded the prior 52-week high 110.68.",
+          "invalidation": 110.68
+        }
+      ]
+    },
+    {
+      "ticker": "BUG",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 56.73,
+        "change_pct": 11.45,
+        "volume": 10930100,
+        "vol_avg50": 2930700,
+        "vol_ratio": 3.73,
+        "sma20": 47.02,
+        "sma50": 47.41,
+        "sma200": 37.3,
+        "rsi14": 71.94,
+        "macd": 1.5,
+        "macd_signal": 0.52,
+        "macd_hist": 0.98
+      },
+      "previous": {
+        "close": 50.9,
+        "change_pct": 0.99,
+        "volume": 3607700,
+        "vol_avg50": 2747406,
+        "vol_ratio": 1.31,
+        "sma20": 46.54,
+        "sma50": 47.22,
+        "sma200": 37.15,
+        "rsi14": 61.3,
+        "macd": 0.9,
+        "macd_signal": 0.28,
+        "macd_hist": 0.63
+      },
+      "high_52w": 57.6,
+      "low_52w": 23.15,
+      "swing_high_20": 51.62,
+      "swing_low_20": 42.08,
+      "pivots": {
+        "P": 50.28,
+        "R1": 51.72,
+        "R2": 52.55,
+        "S1": 49.45,
+        "S2": 48.01
+      },
+      "signals": [
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 56.73 broke above the 20-session swing high 51.62 on volume ratio 3.73 (volume 10,930,100 vs 50-day avg 2,930,700).",
+          "invalidation": 51.62
+        },
+        {
+          "type": "new_52w_high",
+          "direction": "bullish",
+          "detail": "Today's high 57.60 met or exceeded the prior 52-week high 52.93.",
+          "invalidation": 52.93
+        }
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 461.91,
+        "change_pct": 14.17,
+        "volume": 20013300,
+        "vol_avg50": 6907068,
+        "vol_ratio": 2.9,
+        "sma20": 351.64,
+        "sma50": 369.31,
+        "sma200": 290.36,
+        "rsi14": 74.0,
+        "macd": 15.41,
+        "macd_signal": 2.45,
+        "macd_hist": 12.95
+      },
+      "previous": {
+        "close": 404.58,
+        "change_pct": 1.76,
+        "volume": 5731500,
+        "vol_avg50": 6632256,
+        "vol_ratio": 0.86,
+        "sma20": 345.95,
+        "sma50": 367.94,
+        "sma200": 288.81,
+        "rsi14": 64.34,
+        "macd": 8.64,
+        "macd_signal": -0.78,
+        "macd_hist": 9.43
+      },
+      "high_52w": 474.29,
+      "low_52w": 139.57,
+      "swing_high_20": 411.85,
+      "swing_low_20": 301.28,
+      "pivots": {
+        "P": 399.36,
+        "R1": 412.27,
+        "R2": 419.96,
+        "S1": 391.67,
+        "S2": 378.76
+      },
+      "signals": [
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 461.91 broke above the 20-session swing high 411.85 on volume ratio 2.90 (volume 20,013,300 vs 50-day avg 6,907,068).",
+          "invalidation": 411.85
+        },
+        {
+          "type": "new_52w_high",
+          "direction": "bullish",
+          "detail": "Today's high 474.29 met or exceeded the prior 52-week high 432.33.",
+          "invalidation": 432.33
+        }
+      ]
+    },
+    {
+      "ticker": "DT",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 50.18,
+        "change_pct": 1.35,
+        "volume": 4890100,
+        "vol_avg50": 7230430,
+        "vol_ratio": 0.68,
+        "sma20": 45.55,
+        "sma50": 54.38,
+        "sma200": 45.45,
+        "rsi14": 53.54,
+        "macd": -1.41,
+        "macd_signal": -2.47,
+        "macd_hist": 1.06
+      },
+      "previous": {
+        "close": 49.51,
+        "change_pct": 3.93,
+        "volume": 6650600,
+        "vol_avg50": 7293686,
+        "vol_ratio": 0.91,
+        "sma20": 45.38,
+        "sma50": 54.55,
+        "sma200": 45.38,
+        "rsi14": 51.57,
+        "macd": -1.78,
+        "macd_signal": -2.73,
+        "macd_hist": 0.95
+      },
+      "high_52w": 66.3,
+      "low_52w": 31.64,
+      "swing_high_20": 49.96,
+      "swing_low_20": 41.91,
+      "pivots": {
+        "P": 48.16,
+        "R1": 51.31,
+        "R2": 53.12,
+        "S1": 46.35,
+        "S2": 43.2
       },
       "signals": []
     },

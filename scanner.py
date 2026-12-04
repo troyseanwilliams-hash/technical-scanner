@@ -48,6 +48,13 @@ TICKERS = [
     "MU",
     "NET",   # Cloudflare
     "SPCX",  # SpaceX (IPO Jun 2026 - moderate history)
+    "IBM",
+    "QUBT",
+    "VST",
+    "CIBR",  # cybersecurity ETF
+    "BUG",   # cybersecurity ETF
+    "PANW",
+    "DT",
     "SPY",   # market reference
     "QQQ",   # market reference
 ]
