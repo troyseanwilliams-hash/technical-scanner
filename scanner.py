@@ -46,6 +46,8 @@ TICKERS = [
     "MOD",   # Modexus Solutions (NYSE)
     "IONQ",
     "MU",
+    "NET",   # Cloudflare
+    "SPCX",  # SpaceX (IPO Jun 2026 - moderate history)
     "SPY",   # market reference
     "QQQ",   # market reference
 ]

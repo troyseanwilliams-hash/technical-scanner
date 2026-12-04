@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "generated_at": "2026-12-04T01:16:59Z",
+  "generated_at": "2026-12-04T02:48:10Z",
   "data_source": "Yahoo Finance",
   "tickers": [
     {
@@ -11,7 +11,7 @@
       "today": {
         "close": 121.04,
         "change_pct": 8.28,
-        "volume": 177087870,
+        "volume": 177462600,
         "vol_avg50": null,
         "vol_ratio": null,
         "sma20": null,
@@ -36,7 +36,7 @@
         "macd_signal": -0.52,
         "macd_hist": 2.05
       },
-      "high_52w": 123.18,
+      "high_52w": 123.2,
       "low_52w": 73.85,
       "swing_high_20": null,
       "swing_low_20": null,
@@ -51,7 +51,7 @@
         {
           "type": "new_52w_high",
           "direction": "bullish",
-          "detail": "Today's high 123.18 met or exceeded the prior 52-week high 115.10.",
+          "detail": "Today's high 123.20 met or exceeded the prior 52-week high 115.10.",
           "invalidation": 115.1
         }
       ]
@@ -64,9 +64,9 @@
       "today": {
         "close": 54.62,
         "change_pct": 4.82,
-        "volume": 46717783,
-        "vol_avg50": 59626096,
-        "vol_ratio": 0.78,
+        "volume": 46905800,
+        "vol_avg50": 59629856,
+        "vol_ratio": 0.79,
         "sma20": 48.68,
         "sma50": 62.31,
         "sma200": 86.14,
@@ -110,9 +110,9 @@
       "today": {
         "close": 10.64,
         "change_pct": 13.43,
-        "volume": 57505877,
-        "vol_avg50": 16924702,
-        "vol_ratio": 3.4,
+        "volume": 57656400,
+        "vol_avg50": 16927712,
+        "vol_ratio": 3.41,
         "sma20": 8.78,
         "sma50": 11.59,
         "sma200": 17.73,
@@ -156,8 +156,8 @@
       "today": {
         "close": 161.45,
         "change_pct": 4.89,
-        "volume": 35805767,
-        "vol_avg50": 27559519,
+        "volume": 35934900,
+        "vol_avg50": 27562102,
         "vol_ratio": 1.3,
         "sma20": 146.79,
         "sma50": 204.79,
@@ -202,9 +202,9 @@
       "today": {
         "close": 117.62,
         "change_pct": -1.3,
-        "volume": 7369034,
-        "vol_avg50": 9900123,
-        "vol_ratio": 0.74,
+        "volume": 8283400,
+        "vol_avg50": 9918410,
+        "vol_ratio": 0.84,
         "sma20": 118.43,
         "sma50": 122.97,
         "sma200": 126.91,
@@ -248,8 +248,8 @@
       "today": {
         "close": 271.62,
         "change_pct": 13.53,
-        "volume": 22982907,
-        "vol_avg50": 10367452,
+        "volume": 23004000,
+        "vol_avg50": 10367874,
         "vol_ratio": 2.22,
         "sma20": 227.61,
         "sma50": 244.26,
@@ -294,7 +294,7 @@
         {
           "type": "breakout",
           "direction": "bullish",
-          "detail": "Close 271.62 broke above the 20-session swing high 256.73 on volume ratio 2.22 (volume 22,982,907 vs 50-day avg 10,367,452).",
+          "detail": "Close 271.62 broke above the 20-session swing high 256.73 on volume ratio 2.22 (volume 23,004,000 vs 50-day avg 10,367,874).",
           "invalidation": 256.73
         }
       ]
@@ -307,8 +307,8 @@
       "today": {
         "close": 263.5,
         "change_pct": 0.9,
-        "volume": 2266064,
-        "vol_avg50": 3922729,
+        "volume": 2279800,
+        "vol_avg50": 3923004,
         "vol_ratio": 0.58,
         "sma20": 257.83,
         "sma50": 264.15,
@@ -360,9 +360,9 @@
       "today": {
         "close": 1390.95,
         "change_pct": -1.39,
-        "volume": 2600657,
-        "vol_avg50": 2795949,
-        "vol_ratio": 0.93,
+        "volume": 2649500,
+        "vol_avg50": 2796926,
+        "vol_ratio": 0.95,
         "sma20": 1396.44,
         "sma50": 1305.44,
         "sma200": 1132.16,
@@ -406,9 +406,9 @@
       "today": {
         "close": 320.91,
         "change_pct": -1.29,
-        "volume": 5822553,
-        "vol_avg50": 7244577,
-        "vol_ratio": 0.8,
+        "volume": 6145900,
+        "vol_avg50": 7251044,
+        "vol_ratio": 0.85,
         "sma20": 328.86,
         "sma50": 333.07,
         "sma200": 325.55,
@@ -452,8 +452,8 @@
       "today": {
         "close": 148.01,
         "change_pct": 3.45,
-        "volume": 1400691,
-        "vol_avg50": 2070076,
+        "volume": 1401100,
+        "vol_avg50": 2070084,
         "vol_ratio": 0.68,
         "sma20": 126.42,
         "sma50": 146.18,
@@ -505,9 +505,9 @@
       "today": {
         "close": 34.64,
         "change_pct": 20.32,
-        "volume": 81799464,
-        "vol_avg50": 24898417,
-        "vol_ratio": 3.29,
+        "volume": 82086100,
+        "vol_avg50": 24904150,
+        "vol_ratio": 3.3,
         "sma20": 27.66,
         "sma50": 32.82,
         "sma200": 40.61,
@@ -558,9 +558,9 @@
       "today": {
         "close": 761.1,
         "change_pct": 5.78,
-        "volume": 34335031,
-        "vol_avg50": 31436127,
-        "vol_ratio": 1.09,
+        "volume": 34572600,
+        "vol_avg50": 31440878,
+        "vol_ratio": 1.1,
         "sma20": 705.14,
         "sma50": 862.36,
         "sma200": 783.94,
@@ -597,6 +597,111 @@
       "signals": []
     },
     {
+      "ticker": "NET",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 373.65,
+        "change_pct": 13.23,
+        "volume": 9911100,
+        "vol_avg50": 3733686,
+        "vol_ratio": 2.65,
+        "sma20": 301.82,
+        "sma50": 315.89,
+        "sma200": 261.48,
+        "rsi14": 67.43,
+        "macd": 8.26,
+        "macd_signal": -0.36,
+        "macd_hist": 8.61
+      },
+      "previous": {
+        "close": 329.98,
+        "change_pct": -0.76,
+        "volume": 2671400,
+        "vol_avg50": 3593840,
+        "vol_ratio": 0.74,
+        "sma20": 296.47,
+        "sma50": 315.46,
+        "sma200": 260.57,
+        "rsi14": 58.25,
+        "macd": 3.23,
+        "macd_signal": -2.51,
+        "macd_hist": 5.74
+      },
+      "high_52w": 389.0,
+      "low_52w": 158.83,
+      "swing_high_20": 338.07,
+      "swing_low_20": 233.62,
+      "pivots": {
+        "P": 327.72,
+        "R1": 334.74,
+        "R2": 339.5,
+        "S1": 322.96,
+        "S2": 315.94
+      },
+      "signals": [
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 373.65 broke above the 20-session swing high 338.07 on volume ratio 2.65 (volume 9,911,100 vs 50-day avg 3,733,686).",
+          "invalidation": 338.07
+        },
+        {
+          "type": "new_52w_high",
+          "direction": "bullish",
+          "detail": "Today's high 389.00 met or exceeded the prior 52-week high 370.35.",
+          "invalidation": 370.35
+        }
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 138.74,
+        "change_pct": -0.81,
+        "volume": 68495000,
+        "vol_avg50": 98737688,
+        "vol_ratio": 0.69,
+        "sma20": 136.24,
+        "sma50": 145.1,
+        "sma200": null,
+        "rsi14": 50.15,
+        "macd": -2.02,
+        "macd_signal": -3.0,
+        "macd_hist": 0.97
+      },
+      "previous": {
+        "close": 139.87,
+        "change_pct": 1.72,
+        "volume": 58239800,
+        "vol_avg50": 98580620,
+        "vol_ratio": 0.59,
+        "sma20": 136.1,
+        "sma50": 145.29,
+        "sma200": null,
+        "rsi14": 51.18,
+        "macd": -2.42,
+        "macd_signal": -3.24,
+        "macd_hist": 0.82
+      },
+      "high_52w": 225.64,
+      "low_52w": 104.83,
+      "swing_high_20": 147.6,
+      "swing_low_20": 112.93,
+      "pivots": {
+        "P": 138.47,
+        "R1": 141.68,
+        "R2": 143.5,
+        "S1": 136.65,
+        "S2": 133.44
+      },
+      "signals": []
+    },
+    {
       "ticker": "SPY",
       "status": "ok",
       "error": null,
@@ -604,9 +709,9 @@
       "today": {
         "close": 739.18,
         "change_pct": 0.04,
-        "volume": 35735299,
-        "vol_avg50": 49943820,
-        "vol_ratio": 0.72,
+        "volume": 36654300,
+        "vol_avg50": 49962200,
+        "vol_ratio": 0.73,
         "sma20": 734.33,
         "sma50": 754.68,
         "sma200": 734.43,
@@ -650,9 +755,9 @@
       "today": {
         "close": 672.16,
         "change_pct": 0.89,
-        "volume": 38002096,
-        "vol_avg50": 47475918,
-        "vol_ratio": 0.8,
+        "volume": 39451400,
+        "vol_avg50": 47504904,
+        "vol_ratio": 0.83,
         "sma20": 659.4,
         "sma50": 700.03,
         "sma200": 684.97,
