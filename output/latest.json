@@ -1,0 +1,692 @@
+{
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04T01:16:59Z",
+  "data_source": "Yahoo Finance",
+  "tickers": [
+    {
+      "ticker": "ANT",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 121.04,
+        "change_pct": 8.28,
+        "volume": 177087870,
+        "vol_avg50": null,
+        "vol_ratio": null,
+        "sma20": null,
+        "sma50": null,
+        "sma200": null,
+        "rsi14": null,
+        "macd": 3.2,
+        "macd_signal": 0.22,
+        "macd_hist": 2.98
+      },
+      "previous": {
+        "close": 111.78,
+        "change_pct": 0.92,
+        "volume": 131169000,
+        "vol_avg50": null,
+        "vol_ratio": null,
+        "sma20": null,
+        "sma50": null,
+        "sma200": null,
+        "rsi14": null,
+        "macd": 1.52,
+        "macd_signal": -0.52,
+        "macd_hist": 2.05
+      },
+      "high_52w": 123.18,
+      "low_52w": 73.85,
+      "swing_high_20": null,
+      "swing_low_20": null,
+      "pivots": {
+        "P": 110.95,
+        "R1": 115.6,
+        "R2": 119.41,
+        "S1": 107.14,
+        "S2": 102.49
+      },
+      "signals": [
+        {
+          "type": "new_52w_high",
+          "direction": "bullish",
+          "detail": "Today's high 123.18 met or exceeded the prior 52-week high 115.10.",
+          "invalidation": 115.1
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 54.62,
+        "change_pct": 4.82,
+        "volume": 46717783,
+        "vol_avg50": 59626096,
+        "vol_ratio": 0.78,
+        "sma20": 48.68,
+        "sma50": 62.31,
+        "sma200": 86.14,
+        "rsi14": 52.37,
+        "macd": -2.98,
+        "macd_signal": -4.72,
+        "macd_hist": 1.75
+      },
+      "previous": {
+        "close": 52.11,
+        "change_pct": 2.12,
+        "volume": 44952400,
+        "vol_avg50": 59325842,
+        "vol_ratio": 0.76,
+        "sma20": 48.37,
+        "sma50": 62.95,
+        "sma200": 86.35,
+        "rsi14": 49.7,
+        "macd": -3.76,
+        "macd_signal": -5.16,
+        "macd_hist": 1.4
+      },
+      "high_52w": 138.25,
+      "low_52w": 37.4,
+      "swing_high_20": 62.03,
+      "swing_low_20": 37.4,
+      "pivots": {
+        "P": 51.67,
+        "R1": 54.34,
+        "R2": 56.56,
+        "S1": 49.45,
+        "S2": 46.78
+      },
+      "signals": []
+    },
+    {
+      "ticker": "QBTS",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 10.64,
+        "change_pct": 13.43,
+        "volume": 57505877,
+        "vol_avg50": 16924702,
+        "vol_ratio": 3.4,
+        "sma20": 8.78,
+        "sma50": 11.59,
+        "sma200": 17.73,
+        "rsi14": 56.76,
+        "macd": -0.77,
+        "macd_signal": -1.21,
+        "macd_hist": 0.45
+      },
+      "previous": {
+        "close": 9.38,
+        "change_pct": 6.59,
+        "volume": 21347000,
+        "vol_avg50": 16347700,
+        "vol_ratio": 1.31,
+        "sma20": 8.77,
+        "sma50": 11.72,
+        "sma200": 17.77,
+        "rsi14": 49.52,
+        "macd": -1.03,
+        "macd_signal": -1.32,
+        "macd_hist": 0.3
+      },
+      "high_52w": 32.39,
+      "low_52w": 6.07,
+      "swing_high_20": 11.79,
+      "swing_low_20": 6.07,
+      "pivots": {
+        "P": 9.11,
+        "R1": 9.75,
+        "R2": 10.12,
+        "S1": 8.74,
+        "S2": 8.09
+      },
+      "signals": []
+    },
+    {
+      "ticker": "MRVL",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 161.45,
+        "change_pct": 4.89,
+        "volume": 35805767,
+        "vol_avg50": 27559519,
+        "vol_ratio": 1.3,
+        "sma20": 146.79,
+        "sma50": 204.79,
+        "sma200": 191.2,
+        "rsi14": 48.58,
+        "macd": -14.0,
+        "macd_signal": -19.43,
+        "macd_hist": 5.43
+      },
+      "previous": {
+        "close": 153.92,
+        "change_pct": 0.16,
+        "volume": 49655500,
+        "vol_avg50": 27117076,
+        "vol_ratio": 1.83,
+        "sma20": 146.71,
+        "sma50": 206.78,
+        "sma200": 190.79,
+        "rsi14": 45.28,
+        "macd": -16.32,
+        "macd_signal": -20.78,
+        "macd_hist": 4.46
+      },
+      "high_52w": 329.88,
+      "low_52w": 70.69,
+      "swing_high_20": 174.53,
+      "swing_low_20": 117.8,
+      "pivots": {
+        "P": 151.04,
+        "R1": 158.07,
+        "R2": 162.23,
+        "S1": 146.88,
+        "S2": 139.85
+      },
+      "signals": []
+    },
+    {
+      "ticker": "C",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 117.62,
+        "change_pct": -1.3,
+        "volume": 7369034,
+        "vol_avg50": 9900123,
+        "vol_ratio": 0.74,
+        "sma20": 118.43,
+        "sma50": 122.97,
+        "sma200": 126.91,
+        "rsi14": 45.82,
+        "macd": -1.84,
+        "macd_signal": -2.29,
+        "macd_hist": 0.45
+      },
+      "previous": {
+        "close": 119.17,
+        "change_pct": 0.07,
+        "volume": 10014500,
+        "vol_avg50": 9927444,
+        "vol_ratio": 1.01,
+        "sma20": 118.79,
+        "sma50": 123.25,
+        "sma200": 126.9,
+        "rsi14": 48.99,
+        "macd": -2.0,
+        "macd_signal": -2.41,
+        "macd_hist": 0.4
+      },
+      "high_52w": 147.96,
+      "low_52w": 102.01,
+      "swing_high_20": 127.6,
+      "swing_low_20": 109.99,
+      "pivots": {
+        "P": 119.64,
+        "R1": 120.37,
+        "R2": 121.56,
+        "S1": 118.45,
+        "S2": 117.72
+      },
+      "signals": []
+    },
+    {
+      "ticker": "CRWD",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 271.62,
+        "change_pct": 13.53,
+        "volume": 22982907,
+        "vol_avg50": 10367452,
+        "vol_ratio": 2.22,
+        "sma20": 227.61,
+        "sma50": 244.26,
+        "sma200": 181.19,
+        "rsi14": 65.31,
+        "macd": 0.29,
+        "macd_signal": -4.27,
+        "macd_hist": 4.55
+      },
+      "previous": {
+        "close": 239.25,
+        "change_pct": 2.7,
+        "volume": 11029700,
+        "vol_avg50": 10172310,
+        "vol_ratio": 1.08,
+        "sma20": 226.07,
+        "sma50": 244.08,
+        "sma200": 180.35,
+        "rsi14": 53.91,
+        "macd": -3.46,
+        "macd_signal": -5.41,
+        "macd_hist": 1.94
+      },
+      "high_52w": 286.99,
+      "low_52w": 85.68,
+      "swing_high_20": 256.73,
+      "swing_low_20": 194.7,
+      "pivots": {
+        "P": 233.74,
+        "R1": 245.12,
+        "R2": 250.99,
+        "S1": 227.87,
+        "S2": 216.49
+      },
+      "signals": [
+        {
+          "type": "close_above_sma50",
+          "direction": "bullish",
+          "detail": "Close 271.62 crossed above SMA50 244.26 (previous close 239.25 vs SMA50 244.08).",
+          "invalidation": 244.26
+        },
+        {
+          "type": "breakout",
+          "direction": "bullish",
+          "detail": "Close 271.62 broke above the 20-session swing high 256.73 on volume ratio 2.22 (volume 22,982,907 vs 50-day avg 10,367,452).",
+          "invalidation": 256.73
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 263.5,
+        "change_pct": 0.9,
+        "volume": 2266064,
+        "vol_avg50": 3922729,
+        "vol_ratio": 0.58,
+        "sma20": 257.83,
+        "sma50": 264.15,
+        "sma200": 277.03,
+        "rsi14": 52.92,
+        "macd": -3.61,
+        "macd_signal": -4.43,
+        "macd_hist": 0.83
+      },
+      "previous": {
+        "close": 261.14,
+        "change_pct": 3.04,
+        "volume": 2953900,
+        "vol_avg50": 3937070,
+        "vol_ratio": 0.75,
+        "sma20": 256.94,
+        "sma50": 264.16,
+        "sma200": 277.18,
+        "rsi14": 51.87,
+        "macd": -4.88,
+        "macd_signal": -4.64,
+        "macd_hist": -0.24
+      },
+      "high_52w": 380.78,
+      "low_52w": 228.63,
+      "swing_high_20": 284.97,
+      "swing_low_20": 230.53,
+      "pivots": {
+        "P": 258.38,
+        "R1": 265.28,
+        "R2": 269.42,
+        "S1": 254.24,
+        "S2": 247.34
+      },
+      "signals": [
+        {
+          "type": "macd_bull_cross",
+          "direction": "bullish",
+          "detail": "MACD -3.61 crossed above its signal line -4.43 (previous session MACD -4.88 vs signal -4.64).",
+          "invalidation": 263.5
+        }
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 1390.95,
+        "change_pct": -1.39,
+        "volume": 2600657,
+        "vol_avg50": 2795949,
+        "vol_ratio": 0.93,
+        "sma20": 1396.44,
+        "sma50": 1305.44,
+        "sma200": 1132.16,
+        "rsi14": 54.37,
+        "macd": 20.19,
+        "macd_signal": 27.21,
+        "macd_hist": -7.03
+      },
+      "previous": {
+        "close": 1410.55,
+        "change_pct": 2.44,
+        "volume": 3399900,
+        "vol_avg50": 2787018,
+        "vol_ratio": 1.22,
+        "sma20": 1397.79,
+        "sma50": 1300.64,
+        "sma200": 1130.31,
+        "rsi14": 58.55,
+        "macd": 21.78,
+        "macd_signal": 28.97,
+        "macd_hist": -7.19
+      },
+      "high_52w": 1475.25,
+      "low_52w": 850.51,
+      "swing_high_20": 1475.25,
+      "swing_low_20": 1333.22,
+      "pivots": {
+        "P": 1408.2,
+        "R1": 1425.85,
+        "R2": 1441.15,
+        "S1": 1392.9,
+        "S2": 1375.25
+      },
+      "signals": []
+    },
+    {
+      "ticker": "JPM",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 320.91,
+        "change_pct": -1.29,
+        "volume": 5822553,
+        "vol_avg50": 7244577,
+        "vol_ratio": 0.8,
+        "sma20": 328.86,
+        "sma50": 333.07,
+        "sma200": 325.55,
+        "rsi14": 42.08,
+        "macd": -4.56,
+        "macd_signal": -4.38,
+        "macd_hist": -0.18
+      },
+      "previous": {
+        "close": 325.1,
+        "change_pct": 0.31,
+        "volume": 5492900,
+        "vol_avg50": 7269496,
+        "vol_ratio": 0.76,
+        "sma20": 330.42,
+        "sma50": 333.4,
+        "sma200": 325.49,
+        "rsi14": 45.65,
+        "macd": -4.61,
+        "macd_signal": -4.33,
+        "macd_hist": -0.28
+      },
+      "high_52w": 366.5,
+      "low_52w": 279.1,
+      "swing_high_20": 359.8,
+      "swing_low_20": 309.18,
+      "pivots": {
+        "P": 326.58,
+        "R1": 328.43,
+        "R2": 331.77,
+        "S1": 323.24,
+        "S2": 321.39
+      },
+      "signals": []
+    },
+    {
+      "ticker": "MOD",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 148.01,
+        "change_pct": 3.45,
+        "volume": 1400691,
+        "vol_avg50": 2070076,
+        "vol_ratio": 0.68,
+        "sma20": 126.42,
+        "sma50": 146.18,
+        "sma200": 209.58,
+        "rsi14": 57.4,
+        "macd": 1.64,
+        "macd_signal": -2.37,
+        "macd_hist": 4.01
+      },
+      "previous": {
+        "close": 143.07,
+        "change_pct": -1.56,
+        "volume": 1473100,
+        "vol_avg50": 2063690,
+        "vol_ratio": 0.71,
+        "sma20": 123.94,
+        "sma50": 147.08,
+        "sma200": 209.93,
+        "rsi14": 54.76,
+        "macd": 0.73,
+        "macd_signal": -3.37,
+        "macd_hist": 4.11
+      },
+      "high_52w": 323.25,
+      "low_52w": 87.84,
+      "swing_high_20": 148.8,
+      "swing_low_20": 87.84,
+      "pivots": {
+        "P": 144.18,
+        "R1": 146.87,
+        "R2": 150.68,
+        "S1": 140.37,
+        "S2": 137.68
+      },
+      "signals": [
+        {
+          "type": "close_above_sma50",
+          "direction": "bullish",
+          "detail": "Close 148.01 crossed above SMA50 146.18 (previous close 143.07 vs SMA50 147.08).",
+          "invalidation": 146.18
+        }
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 34.64,
+        "change_pct": 20.32,
+        "volume": 81799464,
+        "vol_avg50": 24898417,
+        "vol_ratio": 3.29,
+        "sma20": 27.66,
+        "sma50": 32.82,
+        "sma200": 40.61,
+        "rsi14": 61.95,
+        "macd": -1.06,
+        "macd_signal": -2.2,
+        "macd_hist": 1.14
+      },
+      "previous": {
+        "close": 28.79,
+        "change_pct": 3.23,
+        "volume": 20441000,
+        "vol_avg50": 24713542,
+        "vol_ratio": 0.83,
+        "sma20": 27.41,
+        "sma50": 32.98,
+        "sma200": 40.61,
+        "rsi14": 51.19,
+        "macd": -1.86,
+        "macd_signal": -2.48,
+        "macd_hist": 0.62
+      },
+      "high_52w": 73.65,
+      "low_52w": 20.28,
+      "swing_high_20": 36.35,
+      "swing_low_20": 20.28,
+      "pivots": {
+        "P": 28.32,
+        "R1": 29.73,
+        "R2": 30.66,
+        "S1": 27.39,
+        "S2": 25.98
+      },
+      "signals": [
+        {
+          "type": "close_above_sma50",
+          "direction": "bullish",
+          "detail": "Close 34.64 crossed above SMA50 32.82 (previous close 28.79 vs SMA50 32.98).",
+          "invalidation": 32.82
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 761.1,
+        "change_pct": 5.78,
+        "volume": 34335031,
+        "vol_avg50": 31436127,
+        "vol_ratio": 1.09,
+        "sma20": 705.14,
+        "sma50": 862.36,
+        "sma200": 783.94,
+        "rsi14": 50.81,
+        "macd": -41.45,
+        "macd_signal": -57.01,
+        "macd_hist": 15.56
+      },
+      "previous": {
+        "close": 719.51,
+        "change_pct": -1.65,
+        "volume": 32932700,
+        "vol_avg50": 31180882,
+        "vol_ratio": 1.06,
+        "sma20": 706.84,
+        "sma50": 868.58,
+        "sma200": 782.24,
+        "rsi14": 47.1,
+        "macd": -50.23,
+        "macd_signal": -60.9,
+        "macd_hist": 10.68
+      },
+      "high_52w": 1255.0,
+      "low_52w": 221.69,
+      "swing_high_20": 853.34,
+      "swing_low_20": 548.13,
+      "pivots": {
+        "P": 730.72,
+        "R1": 748.51,
+        "R2": 777.51,
+        "S1": 701.72,
+        "S2": 683.93
+      },
+      "signals": []
+    },
+    {
+      "ticker": "SPY",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 739.18,
+        "change_pct": 0.04,
+        "volume": 35735299,
+        "vol_avg50": 49943820,
+        "vol_ratio": 0.72,
+        "sma20": 734.33,
+        "sma50": 754.68,
+        "sma200": 734.43,
+        "rsi14": 49.64,
+        "macd": -6.58,
+        "macd_signal": -9.1,
+        "macd_hist": 2.52
+      },
+      "previous": {
+        "close": 738.86,
+        "change_pct": -0.03,
+        "volume": 34491100,
+        "vol_avg50": 50327748,
+        "vol_ratio": 0.69,
+        "sma20": 735.71,
+        "sma50": 755.25,
+        "sma200": 734.17,
+        "rsi14": 49.5,
+        "macd": -7.76,
+        "macd_signal": -9.73,
+        "macd_hist": 1.97
+      },
+      "high_52w": 781.62,
+      "low_52w": 629.28,
+      "swing_high_20": 775.64,
+      "swing_low_20": 686.75,
+      "pivots": {
+        "P": 738.98,
+        "R1": 741.2,
+        "R2": 743.55,
+        "S1": 736.63,
+        "S2": 734.41
+      },
+      "signals": []
+    },
+    {
+      "ticker": "QQQ",
+      "status": "ok",
+      "error": null,
+      "bar_date": "2026-12-03",
+      "today": {
+        "close": 672.16,
+        "change_pct": 0.89,
+        "volume": 38002096,
+        "vol_avg50": 47475918,
+        "vol_ratio": 0.8,
+        "sma20": 659.4,
+        "sma50": 700.03,
+        "sma200": 684.97,
+        "rsi14": 50.36,
+        "macd": -10.41,
+        "macd_signal": -14.99,
+        "macd_hist": 4.58
+      },
+      "previous": {
+        "close": 666.26,
+        "change_pct": -0.56,
+        "volume": 37640400,
+        "vol_avg50": 47379712,
+        "vol_ratio": 0.79,
+        "sma20": 660.39,
+        "sma50": 701.41,
+        "sma200": 684.64,
+        "rsi14": 48.56,
+        "macd": -12.5,
+        "macd_signal": -16.14,
+        "macd_hist": 3.63
+      },
+      "high_52w": 762.86,
+      "low_52w": 555.6,
+      "swing_high_20": 701.45,
+      "swing_low_20": 606.23,
+      "pivots": {
+        "P": 665.96,
+        "R1": 669.91,
+        "R2": 673.56,
+        "S1": 662.31,
+        "S2": 658.36
+      },
+      "signals": []
+    }
+  ]
+}
