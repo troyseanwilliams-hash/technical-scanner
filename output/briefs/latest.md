@@ -1,22 +1,23 @@
-**Daily Market Brief — Fri, Dec 4, 2026**
+**Daily Market Brief — Mon, Dec 7, 2026**
 
-Futures down, Nasdaq hit hardest — an OpenAI revenue-miss report rekindles AI doubts ahead of the jobs report.
+Futures mixed — Dow up, Nasdaq lagging as Nvidia and Tesla slide premarket ahead of Wednesday's Fed decision.
 
 **Holdings**
-- ANT +8.28% to $121.04, record close: joins the Nasdaq-100 on Dec 21 (~$12B in passive demand expected); the NSA post-quantum warning also lifted it. Watch: Dec 15 lock-up frees up to 303M shares; softer premarket with AI names.
-- CRWV +4.82% to $54.62: its $4.3B Meta-backed loan drew $10B+ in orders and the spread was cut 25bp; Rosenblatt reiterated Buy/$160. The ~$46.9B debt load remains the core risk.
-- QBTS +13.43% to $10.64: quantum names surged on the NSA encryption warning, volume ~3.4x average. Flag: securities class actions are pending (Dec 15 lead-plaintiff deadline); still speculative and unprofitable.
+- ANT +4.10% to $126.00: rose against Friday's rout. Watch the calendar: the Dec 15 lock-up frees 303M shares (~$38B) six days before Dec 21 Nasdaq-100 buying (~$12.7B est.).
+- CRWV −12.23% to $47.94: hit hardest by the OpenAI revenue-miss report; now below your $51.71 cost. CFO says under $5B in new capital is needed for the 2027 backlog.
+- IONQ −10.54% to $30.99: quantum gave back the NSA-driven rally; an unconfirmed report on classical-computing advances hit the group late Friday.
+- QBTS −10.62% to $9.51: same quantum reversal. Flag: securities class-action lead-plaintiff deadline is Dec 14.
 
 **Radar**
-- MRVL +4.89% to $161.45: chip rebound; Q3 revenue $3.16B, Q4 guide ~$3.9B held.
-- NVDA −0.76% to $150.57: Huang's Capitol Hill testimony overhang; down ~4% premarket on the OpenAI report.
-- CIBR +8.33% to $110.74: cybersecurity rally on the NSA warning.
-- SPCX −0.81% to $138.74, just above its $135 IPO price: the Dec 8 lock-up expiry frees up to 797.6M shares — the pattern watch is live.
-- CRM −4.93% to $182.88 on a light Q4 guide: the intraday low of $167.88 crossed your $175 alert, but it closed above your sub-$180 buy zone — no closing trigger.
-- New bullish signals (Dec 3): IONQ closed above its 50-day MA at $34.64; MOD closed above its 50-day MA at $148.01.
+- MRVL −5.91% to $151.91: chip rout plus Lumentum-deal dilution concerns, despite a record Q3.
+- NVDA −7.81% to $138.81: delayed 10-Q over material weaknesses in internal controls; down ~5% premarket, filing due Wednesday.
+- CIBR +0.66% to $111.47: cybersecurity held up as the defensive corner.
+- SPCX −4.85% to $132.01 — below its $135 IPO price: Tesla–SpaceX merger talks are off (pattern-relevant), and the lock-up expiry lands tomorrow, Dec 8.
+- CRM −1.45% to $180.23: still just above $180 — no trigger under your below-$180 buy rule.
+- No fresh bullish signals.
 
-**Earnings watch:** No holdings report in the next 30 days — ANT's first report is expected Feb 2027; CRWV's next is est. Feb 25, 2027.
+**Earnings watch:** No holdings report in the next 30 days — IONQ est. Feb 23, 2027; QBTS and CRWV est. Feb 24–25, 2027; ANT Feb–Mar 2027.
 
-**Indices (Thu close):** S&P 500 +0.06% (7,405.98) · Dow −0.20% (51,156.87) · Nasdaq +0.34% (24,773.02).
+**Indices (Fri close):** S&P 500 −1.47% (7,297.07) · Dow −0.77% (50,760.79) · Nasdaq −2.37% (24,186.78). November payrolls fell 6,000 vs ~90,000 expected, with prior months revised down 78,000; unemployment 4.0%.
 
-**Today:** November jobs report 8:30 AM ET (consensus ~90K, unemployment 4.1%); Michigan sentiment 10:00 AM ET; no Fed speakers — FOMC blackout ahead of the Dec 8–9 meeting.
+**Today:** Employment Trends Index 10:00 AM ET; NY Fed consumer expectations 11:00 AM ET; consumer credit 3:00 PM ET. FOMC meets Tue–Wed (decision Wed); CPI Thursday.
